@@ -2,12 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=180&section=header&text=Hi,%20I'm%20Mosa%20👋&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36" width="100%" />
 
-<a href="https://yarinsh.com">
+<a href="https://github.com/yarin9759-gif">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=I+build+games+%F0%9F%8E%AE;I+build+fast+websites+%E2%9A%A1;I+build+bots+%26+automations+%F0%9F%A4%96;Let's+make+something+together!" alt="Typing SVG" />
 </a>
 
 <p>
-  <a href="https://yarinsh.com"><img src="https://img.shields.io/badge/Website-yarinsh.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/yarin9759-gif"><img src="https://img.shields.io/badge/Based_in-Israel_🇮🇱-06b6d4?style=for-the-badge" /></a>
   <img src="https://komarev.com/ghpvc/?username=yarin9759-gif&style=for-the-badge&color=7c3aed&label=Profile+views" />
 </p>
@@ -19,7 +18,7 @@
 ### 🚀 About me
 
 - 🎮 **Game developer** – building my own games and working on **multiplayer / collaborative games** under **@mosagams**
-- 🌐 **Web developer** – I run a small web studio at **[yarinsh.com](https://yarinsh.com)**, building lightning-fast business websites (100/100 PageSpeed, SEO, bilingual Hebrew/English)
+- 🌐 **Web developer** – I build lightning-fast business websites (100/100 PageSpeed, SEO, bilingual Hebrew/English)
 - 🤖 **Bots & automation** – chat bots, tools and scripts that save people time
 - 📱 **Apps** – mobile and desktop apps, from idea to working product
 - 💬 Ask me about **React, TypeScript, game design, Cloudflare and automation**
@@ -66,7 +65,7 @@
 
 ### 💼 Need a website, a bot or a game?
 
-**[👉 Visit yarinsh.com](https://yarinsh.com)** · אפשר לפנות גם בעברית 🙂
+Open an issue or reach out – I'm always happy to collaborate · אפשר לפנות גם בעברית 🙂
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=100&section=footer" width="100%" />
 
